@@ -3,5 +3,8 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
-  }
+  },
+  "powerquery.client.additionalSymbolsDirectories": [
+    "c:/REACT_PERPUS/.vscode/excel-pq-symbols"
+  ]
 }

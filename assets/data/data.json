@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "name": "Admin Perpus",
+      "email": "admin@perpus.id",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "name": "Guru Perpus",
+      "email": "guru@perpus.id",
+      "password": "guru123",
+      "role": "guru"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Buku #1",  
+      "image": "https://images.unsplash.com/photo-1528209392026-4a78249dc9f9?auto=format&fit=crop&w=600&q=60"
+    },
+    {
+      "id": 2,
+      "title": "Buku #2",
+      "author": "Raihan Putra",
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=60"
+    },
+    {
+      "id": 3,
+      "title": "Buku #3",
+      "author": "Dimas Ardi",
+      "image": "https://images.unsplash.com/photo-1471109880861-75cec67f8b68?auto=format&fit=crop&w=600&q=60"
+    }
+  ],
+  "collections": [
+    { "title": "SD / MI", "desc": "Koleksi buku pelajaran dan bacaan SD/MI", "icon": "SD" },
+    { "title": "SMP / MTs", "desc": "Koleksi digital untuk jenjang SMP/MTs", "icon": "SMP" },
+    { "title": "SMA / SMK / MA", "desc": "Koleksi lengkap untuk SMA/SMK/MA", "icon": "SMA" },
+    { "title": "SLB", "desc": "Koleksi pendidikan khusus SLB", "icon": "SLB" },
+    { "title": "PAUD", "desc": "Koleksi edukasi usia dini (PAUD)", "icon": "PA" }
+  ],
+  "categories": [
+    { "title": "Buku Umum", "desc": "Buku bacaan umum untuk seluruh siswa", "icon": "📘" },
+    { "title": "Pelajaran", "desc": "Materi pelajaran SD–SMK lengkap", "icon": "📚" },
+    { "title": "Majalah", "desc": "Majalah bermanfaat untuk menambah wawasan", "icon": "📰" },
+    { "title": "Komik Edukasi", "desc": "Belajar sambil hiburan dengan komik edukatif", "icon": "📖" }
+  ],
+  "news": [
+    {
+      "title": "Perpustakaan TB Tambah Koleksi Digital Baru",
+      "date": "21 November 2025",
+      "desc": "Lebih dari 120 buku digital baru ditambahkan untuk mendukung pembelajaran siswa.",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "title": "Lomba Literasi Tingkat Nasional",
+      "date": "18 November 2025",
+      "desc": "Siswa Taruna Bhakti berhasil meraih prestasi dalam lomba literasi tingkat nasional.",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "title": "Pembaruan Sistem Perpustakaan",
+      "date": "10 November 2025",
+      "desc": "Sistem perpustakaan kini memiliki tampilan baru untuk mempermudah pencarian buku.",
+      "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=60"
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
